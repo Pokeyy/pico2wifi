@@ -1,0 +1,14 @@
+build
+!.vscode/*
+/build/
+*/build/
+build*/
+
+CMakeFiles/
+CMakeCache.txt
+cmake
+
+.vscode/
+*.uf2
+*.bin
+*.elf
